@@ -12,7 +12,7 @@
 - Estudante de Desenvolvimento de Sistemas
 - Foco em desenvolvimento Back-end, APIs e arquitetura de software
 
-[![Portfolio](https://img.shields.io/badge/Visitar%20Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vitoriacole.github.io/vick-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Visitar%20Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-vicky-seven.vercel.app/)
 
 ### Tecnologias
 <div align="left">
